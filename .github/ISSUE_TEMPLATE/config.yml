@@ -3,3 +3,7 @@ contact_links:
   - name: Xem Kanban Board
     url: https://github.com/users/phamzduong-pixel/projects/1
     about: Xem trạng thái các yêu cầu trên Kanban Board
+
+  - name: Xem Traceability Matrix
+    url: https://github.com/phamzduong-pixel/tms-requirements/wiki/Traceability
+    about: Xem ma trận truy vết NEED-FEAT-UC-SUPL

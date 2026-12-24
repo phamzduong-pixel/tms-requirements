@@ -7,3 +7,7 @@ contact_links:
   - name: Xem Traceability Matrix
     url: https://github.com/phamzduong-pixel/tms-requirements/wiki/Traceability
     about: Xem ma trận truy vết NEED-FEAT-UC-SUPL
+
+  - name: Câu hỏi về quy trình RE
+    url: https://github.com/phamzduong-pixel/tms-requirements/discussions
+    about: Đặt câu hỏi về quy trình RE trong GitHub Discussions

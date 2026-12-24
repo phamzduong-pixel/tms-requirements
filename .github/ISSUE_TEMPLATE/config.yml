@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Xem repository TMS
+    url: https://github.com/phamzduong-pixel/tms-requirements
+    about: Xem thông tin và các thành phần của dự án TMS

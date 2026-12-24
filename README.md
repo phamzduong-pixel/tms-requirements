@@ -32,3 +32,8 @@
 - Mỗi UC liên kết đến FEAT liên quan.
 - Mỗi Epic FEAT chứa task list liên kết đến các UC con.
 - Mỗi Pull Request cần đề cập đến ít nhất một Issue liên quan.
+
+## Liên kết nhanh
+
+- [Kanban Board](https://github.com/users/phamzduong-pixel/projects/1)
+- [Tạo Issue theo mẫu](https://github.com/phamzduong-pixel/tms-requirements/issues/new/choose)
